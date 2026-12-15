@@ -178,7 +178,7 @@ msgstr "Eksportēt konfigurāciju kā..."
 
 #: xfce4-panel-profiles/xfce4-panel-profiles.py:444
 msgid "Untitled"
-msgstr "Bez virsraksta"
+msgstr "Bez nosaukuma"
 
 #: xfce4-panel-profiles/xfce4-panel-profiles.py:452
 msgid "Location"
