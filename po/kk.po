@@ -31,19 +31,19 @@ msgstr "Панель профильдері"
 #: xfce4-panel-profiles/xfce4-panel-profiles.glade:23
 #: xfce4-panel-profiles/xfce4-panel-profiles.py:323
 msgid "Backup and restore your panel configuration"
-msgstr "Панель баптауларын қорға көшіру және қалпына келтіру"
+msgstr "Панель баптауларының сақтық көшірмесін жасау және қалпына келтіру"
 
 #: org.xfce.PanelProfiles.desktop.in:11
 msgid ""
 "Configuration;User;panel;taskbar;layout;switch;apply;restore;save;backup;remove;import;export;"
 msgstr ""
-"Configuration;User;panel;taskbar;layout;switch;apply;restore;save;backup;remove;import;export;конфигурация;пйдаланушы;панель;тапсырмалар;жайма;ауыстыру;іске"
-" асыру;қалпына келтіру;сақтау;қор көшірме;өшіру;импорт;экспорт;"
+"Configuration;User;panel;taskbar;layout;switch;apply;restore;save;backup;remove;import;export;конфигурация;пайдаланушы;панель;тапсырмалар;жайма;ауыстыру;іске"
+" асыру;қалпына келтіру;сақтау;сақтық көшірме;өшіру;импорт;экспорт;"
 
 #: xfce4-panel-profiles/xfce4-panel-profiles.glade:68
 #: xfce4-panel-profiles/xfce4-panel-profiles.py:438
 msgid "Filename"
-msgstr "Файл аты"
+msgstr "Файл атауы"
 
 #: xfce4-panel-profiles/xfce4-panel-profiles.glade:84
 msgid "Date Modified"
@@ -53,7 +53,7 @@ msgstr "Өзгертілген күні"
 #: xfce4-panel-profiles/xfce4-panel-profiles.glade:108
 #: xfce4-panel-profiles/xfce4-panel-profiles.py:386
 msgid "Apply Configuration"
-msgstr "Баптауларды іске асыру"
+msgstr "Баптауларды қолдану"
 
 #: xfce4-panel-profiles/xfce4-panel-profiles.glade:122
 #: xfce4-panel-profiles/xfce4-panel-profiles.glade:123
@@ -82,7 +82,7 @@ msgstr "Кө_мек"
 
 #: xfce4-panel-profiles/xfce4-panel-profiles.glade:212
 msgid "_About"
-msgstr "Осы т_уралы"
+msgstr "Бағдарлама т_уралы"
 
 #: xfce4-panel-profiles/xfce4-panel-profiles.glade:227
 msgid "_Close"
@@ -136,24 +136,24 @@ msgstr "ОК"
 
 #: xfce4-panel-profiles/xfce4-panel-profiles.py:336
 msgid "Name the new panel configuration"
-msgstr "Жаңа панель баптауларын атау"
+msgstr "Панельдің жаңа баптауларына атау беру"
 
 #: xfce4-panel-profiles/xfce4-panel-profiles.py:360
 #, python-format
 msgid "Backup_%s"
-msgstr "Қор_көшірме_%s"
+msgstr "Көшірме_%s"
 
 #: xfce4-panel-profiles/xfce4-panel-profiles.py:376
 msgid ""
 "Do you want to apply this configuration?\n"
 " The current configuration will be lost!"
 msgstr ""
-"Бұл конфигурацияны іске асырғыңыз келе ме?\n"
-" Ағымдағы конфигурация жоғалатын болады!"
+"Осы конфигурацияны қолдану керек пе?\n"
+" Ағымдағы конфигурация жоғалады!"
 
 #: xfce4-panel-profiles/xfce4-panel-profiles.py:393
 msgid "Make a backup of the current configuration"
-msgstr "Ағымдағы конфигурацияның қор көшірмесін жасау"
+msgstr "Ағымдағы конфигурацияның сақтық көшірмесін жасау"
 
 #: xfce4-panel-profiles/xfce4-panel-profiles.py:404
 msgid "Errors occurred while parsing the current configuration."
@@ -169,12 +169,12 @@ msgid ""
 "Do you want to save despite the errors? Some configuration information could"
 " be missing."
 msgstr ""
-"Қателерге қарамай сақтауды қалайсыз ба? Конфигурацияның кейбір ақпараты жоқ "
-"болуы мүмкін."
+"Қателерге қарамастан сақтау керек пе? Конфигурацияның кейбір деректері "
+"жетіспеуі мүмкін."
 
 #: xfce4-panel-profiles/xfce4-panel-profiles.py:432
 msgid "Export configuration as..."
-msgstr "Баптауларды қалайша экспорттау..."
+msgstr "Баптауларды басқа атаумен экспорттау..."
 
 #: xfce4-panel-profiles/xfce4-panel-profiles.py:444
 msgid "Untitled"
@@ -191,16 +191,15 @@ msgstr "Буманы таңдау"
 #: xfce4-panel-profiles/xfce4-panel-profiles.py:488
 #, python-format
 msgid "<b>A file named \"%s\" already exists. Do you want to replace it?</b>"
-msgstr ""
-"<b>\"%s\" деп аталатын файл бар болып тұр. Оны алмастыруды қалайсыз ба?</b>"
+msgstr "<b>«%s» атты файл бар. Оны алмастыру керек пе?</b>"
 
 #: xfce4-panel-profiles/xfce4-panel-profiles.py:489
 #, python-format
 msgid ""
 "The file already exists in \"%s\", replacing it will overwrite its contents."
 msgstr ""
-"Файл \"%s\" ішінде бар болып тұр, оны алмастыру нәтижесінде мазмұны үстінен "
-"жазылады."
+"«%s» бумасында мұндай файл бар. Оны алмастырсаңыз, бұрынғы мазмұнының "
+"үстінен жазылады."
 
 #: xfce4-panel-profiles/xfce4-panel-profiles.py:491
 msgid "Replace"
@@ -208,12 +207,11 @@ msgstr "Алмастыру"
 
 #: data/metainfo/org.xfce.PanelProfiles.appdata.xml.in:6
 msgid "Xfce Panel Profiles"
-msgstr "Xfce панель профильдері"
+msgstr "Xfce панелінің профильдері"
 
 #: data/metainfo/org.xfce.PanelProfiles.appdata.xml.in:7
 msgid "Application to manage different panel layouts in Xfce"
-msgstr ""
-"Xfce ішінде әр түрлі панель конфигурацияларын басқаруға арналған қолданба"
+msgstr "Xfce панелінің әртүрлі конфигурациясын басқаруға арналған қолданба"
 
 #: data/metainfo/org.xfce.PanelProfiles.appdata.xml.in:11
 msgid ""
@@ -221,7 +219,7 @@ msgid ""
 "enables managing different layouts with little effort. Xfce4-panel-profiles "
 "makes it possible to backup, restore, import and export panel layouts."
 msgstr ""
-"Xfce панелі көмегімен көптеген панель жаймаларын жасауға болады. Бұл құрал "
-"әр түрлі жаймаларды оңай басқаруға мүмкіндік береді. Xfce4-panel-profiles "
-"көмегімен панель жаймаларының қор көшірмесін жасау, қалпына келтіру, "
-"импорттау және экспорттауға болады."
+"Xfce панелінде көптеген жайма жасауға болады. Бұл сайман оларды оңай "
+"басқаруға мүмкіндік береді. Xfce4-panel-profiles арқылы панель жаймаларының "
+"сақтық көшірмесін жасауға, оларды қалпына келтіруге, импорттауға және "
+"экспорттауға болады."
