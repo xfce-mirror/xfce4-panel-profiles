@@ -1,0 +1,222 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR Xfce
+# This file is distributed under the same license as the xfce-apps.xfce4-panel-profiles package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# 
+# Translators:
+# Robin van der Vliet <info@robinvandervliet.com>, 2018
+# Iris Ilexiris <iris.ilexiris@gmail.com>, 2023
+# Xfce Bot <transifex@xfce.org>, 2025
+# Warut Bunprasert <warut.b@disroot.org>, 2026
+# 
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: xfce-apps.xfce4-panel-profiles\n"
+"Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
+"POT-Creation-Date: 2025-07-18 11:04+0200\n"
+"PO-Revision-Date: 2018-07-13 15:34+0000\n"
+"Last-Translator: Warut Bunprasert <warut.b@disroot.org>, 2026\n"
+"Language-Team: Esperanto (https://app.transifex.com/xfce/teams/16840/eo/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: eo\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: org.xfce.PanelProfiles.desktop.in:3
+#: xfce4-panel-profiles/xfce4-panel-profiles.glade:18
+msgid "Panel Profiles"
+msgstr "Panelaj profiloj"
+
+#: org.xfce.PanelProfiles.desktop.in:4
+#: xfce4-panel-profiles/xfce4-panel-profiles.glade:23
+#: xfce4-panel-profiles/xfce4-panel-profiles.py:323
+msgid "Backup and restore your panel configuration"
+msgstr "Savkopii kaj restaŭri vian panelan agordon"
+
+#: org.xfce.PanelProfiles.desktop.in:11
+msgid ""
+"Configuration;User;panel;taskbar;layout;switch;apply;restore;save;backup;remove;import;export;"
+msgstr ""
+"Agordo;Uzanto;panelo;taskostrio;aranĝo;ŝanĝi;apliki;restaŭri;konservi;savkopio;forigi;importi;eksporti;"
+
+#: xfce4-panel-profiles/xfce4-panel-profiles.glade:68
+#: xfce4-panel-profiles/xfce4-panel-profiles.py:438
+msgid "Filename"
+msgstr "Dosiernomo"
+
+#: xfce4-panel-profiles/xfce4-panel-profiles.glade:84
+msgid "Date Modified"
+msgstr "Dato de modifo"
+
+#: xfce4-panel-profiles/xfce4-panel-profiles.glade:107
+#: xfce4-panel-profiles/xfce4-panel-profiles.glade:108
+#: xfce4-panel-profiles/xfce4-panel-profiles.py:386
+msgid "Apply Configuration"
+msgstr "Apliki agordon"
+
+#: xfce4-panel-profiles/xfce4-panel-profiles.glade:122
+#: xfce4-panel-profiles/xfce4-panel-profiles.glade:123
+#: xfce4-panel-profiles/xfce4-panel-profiles.py:343
+msgid "Save Configuration"
+msgstr "Konservi agordon"
+
+#: xfce4-panel-profiles/xfce4-panel-profiles.glade:137
+#: xfce4-panel-profiles/xfce4-panel-profiles.glade:138
+msgid "Remove Configuration"
+msgstr "Forigi agordon"
+
+#: xfce4-panel-profiles/xfce4-panel-profiles.glade:152
+#: xfce4-panel-profiles/xfce4-panel-profiles.glade:153
+msgid "Export"
+msgstr "Eksporti"
+
+#: xfce4-panel-profiles/xfce4-panel-profiles.glade:167
+#: xfce4-panel-profiles/xfce4-panel-profiles.glade:168
+msgid "Import"
+msgstr "Importi"
+
+#: xfce4-panel-profiles/xfce4-panel-profiles.glade:197
+msgid "_Help"
+msgstr "_Helpo"
+
+#: xfce4-panel-profiles/xfce4-panel-profiles.glade:212
+msgid "_About"
+msgstr "_Pri"
+
+#: xfce4-panel-profiles/xfce4-panel-profiles.glade:227
+msgid "_Close"
+msgstr "_Fermi"
+
+#: xfce4-panel-profiles/xfce4-panel-profiles.py:126
+msgid "Current Configuration"
+msgstr "Nuna agordo"
+
+#: xfce4-panel-profiles/xfce4-panel-profiles.py:144
+msgid "Today"
+msgstr "Hodiaŭ"
+
+#: xfce4-panel-profiles/xfce4-panel-profiles.py:146
+msgid "Yesterday"
+msgstr "Hieraŭ"
+
+#: xfce4-panel-profiles/xfce4-panel-profiles.py:210
+#, python-format
+msgid "%s (Copy of %s)"
+msgstr "%s (kopio de %s)"
+
+#: xfce4-panel-profiles/xfce4-panel-profiles.py:228
+msgid "Import configuration file..."
+msgstr "Importi agordan dosieron..."
+
+#: xfce4-panel-profiles/xfce4-panel-profiles.py:231
+#: xfce4-panel-profiles/xfce4-panel-profiles.py:342
+#: xfce4-panel-profiles/xfce4-panel-profiles.py:385
+#: xfce4-panel-profiles/xfce4-panel-profiles.py:412
+#: xfce4-panel-profiles/xfce4-panel-profiles.py:465
+#: xfce4-panel-profiles/xfce4-panel-profiles.py:490
+msgid "Cancel"
+msgstr "Nuligi"
+
+#: xfce4-panel-profiles/xfce4-panel-profiles.py:232
+msgid "Open"
+msgstr "Malfermi"
+
+#: xfce4-panel-profiles/xfce4-panel-profiles.py:246
+msgid ""
+"Invalid configuration file!\n"
+"Please select a valid configuration file."
+msgstr ""
+"Nevalida agorda dosiero!\n"
+"Bonvolu elekti validan agordan dosieron."
+
+#: xfce4-panel-profiles/xfce4-panel-profiles.py:254
+msgid "OK"
+msgstr "Bone"
+
+#: xfce4-panel-profiles/xfce4-panel-profiles.py:336
+msgid "Name the new panel configuration"
+msgstr "Nomu la novan panelan agordon"
+
+#: xfce4-panel-profiles/xfce4-panel-profiles.py:360
+#, python-format
+msgid "Backup_%s"
+msgstr "Savkopio_%s"
+
+#: xfce4-panel-profiles/xfce4-panel-profiles.py:376
+msgid ""
+"Do you want to apply this configuration?\n"
+" The current configuration will be lost!"
+msgstr ""
+"Ĉu vi volas apliki ĉi tiun agordon?\n"
+" La nuna agordo perdiĝos!"
+
+#: xfce4-panel-profiles/xfce4-panel-profiles.py:393
+msgid "Make a backup of the current configuration"
+msgstr "Fari savkopion de la nuna agordo"
+
+#: xfce4-panel-profiles/xfce4-panel-profiles.py:404
+msgid "Errors occurred while parsing the current configuration."
+msgstr "Eraroj okazis dum analizo de la nuna agordo."
+
+#: xfce4-panel-profiles/xfce4-panel-profiles.py:413
+#: xfce4-panel-profiles/xfce4-panel-profiles.py:469
+msgid "Save"
+msgstr "Konservi"
+
+#: xfce4-panel-profiles/xfce4-panel-profiles.py:424
+msgid ""
+"Do you want to save despite the errors? Some configuration information could"
+" be missing."
+msgstr ""
+"Ĉu vi volas konservi malgraŭ la eraroj? Iuj agordaj informoj eble mankos."
+
+#: xfce4-panel-profiles/xfce4-panel-profiles.py:432
+msgid "Export configuration as..."
+msgstr "Eksporti agordon kiel..."
+
+#: xfce4-panel-profiles/xfce4-panel-profiles.py:444
+msgid "Untitled"
+msgstr "Sentitola"
+
+#: xfce4-panel-profiles/xfce4-panel-profiles.py:452
+msgid "Location"
+msgstr "Loko"
+
+#: xfce4-panel-profiles/xfce4-panel-profiles.py:456
+msgid "Select a Folder"
+msgstr "Elekti dosierujon"
+
+#: xfce4-panel-profiles/xfce4-panel-profiles.py:488
+#, python-format
+msgid "<b>A file named \"%s\" already exists. Do you want to replace it?</b>"
+msgstr "<b>Dosiero nomita \"%s\" jam ekzistas. Ĉu vi volas anstataŭigi ĝin?</b>"
+
+#: xfce4-panel-profiles/xfce4-panel-profiles.py:489
+#, python-format
+msgid ""
+"The file already exists in \"%s\", replacing it will overwrite its contents."
+msgstr "La dosiero jam ekzistas en \"%s\"; anstataŭigo superskribos ĝian enhavon."
+
+#: xfce4-panel-profiles/xfce4-panel-profiles.py:491
+msgid "Replace"
+msgstr "Anstataŭigi"
+
+#: data/metainfo/org.xfce.PanelProfiles.appdata.xml.in:6
+msgid "Xfce Panel Profiles"
+msgstr "Panelaj profiloj de Xfce"
+
+#: data/metainfo/org.xfce.PanelProfiles.appdata.xml.in:7
+msgid "Application to manage different panel layouts in Xfce"
+msgstr "Aplikaĵo por administri diversajn panelajn aranĝojn en Xfce"
+
+#: data/metainfo/org.xfce.PanelProfiles.appdata.xml.in:11
+msgid ""
+"Multitude of panel layouts can be created using Xfce panel. This tool "
+"enables managing different layouts with little effort. Xfce4-panel-profiles "
+"makes it possible to backup, restore, import and export panel layouts."
+msgstr ""
+"Per la panelo de Xfce eblas krei multajn panelajn aranĝojn. Ĉi tiu ilo "
+"ebligas facile administri diversajn aranĝojn. Xfce4-panel-profiles ebligas "
+"savkopii, restaŭri, importi kaj eksporti panelajn aranĝojn."
